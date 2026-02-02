@@ -12,14 +12,36 @@ A Claude skill that converts Android XML layouts to idiomatic Jetpack Compose co
 
 ## Installation
 
-### Claude Code / CLI
+## Installation
+
+### Global (all projects)
+
+1. Clone the skill:
 ```bash
-cp -r xml-to-compose ~/.claude/skills/
+   git clone https://github.com/singhsume123/xml-to-compose-skill.git ~/.claude/skills/xml-to-compose-skill
 ```
 
-### Project-level
+2. Verify:
 ```bash
-cp -r xml-to-compose .claude/skills/
+   ls ~/.claude/skills/xml-to-compose-skill/SKILL.md
+```
+
+### Project-level (single project)
+
+1. Navigate to your project:
+```bash
+   cd /path/to/your/project
+```
+
+2. Clone the skill:
+```bash
+   git clone https://github.com/singhsume123/xml-to-compose-skill.git .claude/skills/xml-to-compose-skill
+```
+
+## Updating
+```bash
+cd ~/.claude/skills/xml-to-compose-skill
+git pull
 ```
 
 ## Usage
