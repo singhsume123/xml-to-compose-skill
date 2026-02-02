@@ -2,7 +2,7 @@
   "name": "xml-to-compose",
   "version": "1.0.0",
   "description": "Convert Android XML layouts to Jetpack Compose. Handles layouts (LinearLayout, ConstraintLayout, RecyclerView), widgets (TextView, EditText, ImageView, Button), and attributes with proper modifier ordering.",
-  "author": "anthropic-sumeet",
+  "author": "singhsume123",
   "tags": [
     "android",
     "jetpack-compose",
@@ -14,5 +14,5 @@
     "compose"
   ],
   "license": "MIT",
-  "repository": "https://github.com/anthropic-sumeet/xml-to-compose-skill"
+  "repository": "https://github.com/singhsume123/xml-to-compose-skill"
 }
